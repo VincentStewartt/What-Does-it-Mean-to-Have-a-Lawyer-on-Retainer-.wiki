@@ -1,5 +1,3 @@
-## What Does it Mean to Have a Lawyer on Retainer?
-
 In today's world, more and more people are seeking legal counsel. It is not always easy to find a lawyer who will represent your interests in the courtroom. In some cases, you may need a lawyer on retainer to ensure that you have someone available when you need them.
 This article will explore the benefits of having a lawyer on retainer, what it means for your case, and how to find the right one for you.
 The average person doesn't have enough money to pay for an attorney every time they need one. This is why many people are turning to lawyers on retainer. Lawyers on retainer are typically hired by businesses or individuals who would like legal representation at their disposal at any time during the year.
